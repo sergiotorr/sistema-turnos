@@ -1,0 +1,16 @@
+# Python y Django
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Archivos temporales y del sistema (macOS)
+.DS_Store
+*.zip
+*.sql
